@@ -1,0 +1,39 @@
+{
+  "groups": [
+    {
+      "id": "g_7c5b235d",
+      "name": "小然宝生活馆-日常循环",
+      "shop": "然宝",
+      "time": "2026-11-19 08:00",
+      "tasks": [
+        {
+          "type": "offline",
+          "params": {
+            "batch_type": "批次B"
+          },
+          "label": "活动下线(批次B)"
+        },
+        {
+          "type": "wash",
+          "params": {
+            "exclude_task_id": null,
+            "auto_two_steps": true,
+            "batch_type": "批次B"
+          },
+          "label": "妙手洗货(批次B, 两步:开)"
+        },
+        {
+          "type": "online",
+          "params": {
+            "version": "V1",
+            "activity": "24252",
+            "stop_num": 10,
+            "wash_task_id": null,
+            "batch_type": "批次A"
+          },
+          "label": "上线V1 活动24252 批次A"
+        }
+      ]
+    }
+  ]
+}

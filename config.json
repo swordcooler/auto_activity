@@ -1,0 +1,119 @@
+{
+  "activity_ids": [
+    "24396",
+    "20981",
+    "24354"
+  ],
+  "shoucan": {
+    "base_url": "https://nu8.lingmoucx.com",
+    "cookie": "PHPSESSID=48irfrel9ju7d2i55j67renp18",
+    "image_dir": "C:\\Users\\ran\\Desktop\\小程序图"
+  },
+  "shops": {
+    "然宝": {
+      "shop_id": 1,
+      "full_shop_name": "小然宝生活馆",
+      "port": 9223,
+      "product_path": "D:\\pdd_product\\ranbao.xlsx",
+      "version": "V1"
+    },
+    "燕宝": {
+      "shop_id": 14,
+      "full_shop_name": "燕芽婴品",
+      "port": 9224,
+      "product_path": "D:\\pdd_product\\yanbao.xlsx",
+      "version": "V1"
+    },
+    "天宝": {
+      "shop_id": 13,
+      "full_shop_name": "天萌宝贝婴童店",
+      "port": 9225,
+      "product_path": "D:\\pdd_product\\tianbao.xlsx",
+      "version": "V2"
+    },
+    "茵宝": {
+      "shop_id": 15,
+      "full_shop_name": "茵茵贝贝生活馆",
+      "port": 9226,
+      "product_path": "D:\\pdd_product\\yinbao.xlsx",
+      "version": "V2"
+    },
+    "漫宝": {
+      "shop_id": 11,
+      "full_shop_name": "漫漫童行",
+      "port": 9227,
+      "product_path": "D:\\pdd_product\\manbao.xlsx",
+      "version": "V2"
+    },
+    "娴宝": {
+      "shop_id": 8,
+      "full_shop_name": "娴娴宝妈生活馆",
+      "port": 9228,
+      "product_path": "D:\\pdd_product\\xianbao.xlsx",
+      "version": "V2"
+    },
+    "童宝": {
+      "shop_id": 9,
+      "full_shop_name": "童芯童梦母婴店",
+      "port": 9229,
+      "product_path": "D:\\pdd_product\\tongbao.xlsx",
+      "version": "V1"
+    },
+    "悠宝": {
+      "shop_id": 17,
+      "full_shop_name": "悠然童年母婴店",
+      "port": 9230,
+      "product_path": "D:\\pdd_product\\youbao.xlsx",
+      "version": "V2"
+    },
+    "星宝": {
+      "shop_id": 16,
+      "full_shop_name": "星禾拾光婴童店",
+      "port": 9231,
+      "product_path": "D:\\pdd_product\\xingbao.xlsx",
+      "version": "V2"
+    },
+    "迪宝": {
+      "shop_id": 18,
+      "full_shop_name": "迪迪家母婴生活馆",
+      "port": 9232,
+      "product_path": "D:\\pdd_product\\dibao.xlsx",
+      "version": "V1"
+    },
+    "洋宝": {
+      "shop_id": 3,
+      "full_shop_name": "天婴宝生活馆",
+      "port": 9233,
+      "product_path": "D:\\pdd_product\\yangbao.xlsx",
+      "version": "V1"
+    },
+    "悦宝": {
+      "shop_id": 6,
+      "full_shop_name": "悦纸品",
+      "port": 9234,
+      "product_path": "D:\\pdd_product\\yuebao.xlsx",
+      "version": "V1"
+    },
+    "萌宝": {
+      "shop_id": 7,
+      "full_shop_name": "萌喵好物社",
+      "port": 9235,
+      "product_path": "D:\\pdd_product\\mengbao.xlsx",
+      "version": "V1"
+    },
+    "云宝": {
+      "shop_id": 4,
+      "full_shop_name": "云柔纸巾折扣仓",
+      "port": 9236,
+      "product_path": "D:\\pdd_product\\yunbao.xlsx",
+      "version": "V1"
+    },
+    "朵宝": {
+      "shop_id": 10,
+      "full_shop_name": "朵朵生活馆",
+      "port": 9237,
+      "product_path": "D:\\pdd_product\\duobao.xlsx",
+      "version": "V1"
+    }
+  }
+}
